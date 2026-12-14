@@ -1,0 +1,84 @@
+{
+  "S-1": [
+    {
+      "path": "project.yml",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder.xcodeproj",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/FolderTinder.entitlements",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/main.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/AppDelegate.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/MainMenu.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/SortingView.swift",
+      "change": "new"
+    },
+    {
+      "path": "scripts/run.sh",
+      "change": "new"
+    },
+    {
+      "path": ".gitignore",
+      "change": "changed"
+    }
+  ],
+  "S-3": [
+    {
+      "path": "FolderTinder/PreviewView.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/SortingView.swift",
+      "change": "changed"
+    },
+    {
+      "path": "FolderTinder/FolderTinder.entitlements",
+      "change": "changed"
+    }
+  ],
+  "S-2": [
+    {
+      "path": "FolderTinder/SortingModel.swift",
+      "change": "changed"
+    },
+    {
+      "path": "FolderTinder/ItemInfo.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/SortingView.swift",
+      "change": "changed"
+    },
+    {
+      "path": "FolderTinder/AppDelegate.swift",
+      "change": "changed"
+    },
+    {
+      "path": "FolderTinder/PreviewView.swift",
+      "change": "changed"
+    },
+    {
+      "path": "FolderTinder/History.swift",
+      "change": "new"
+    },
+    {
+      "path": "FolderTinder/MainMenu.swift",
+      "change": "changed"
+    }
+  ]
+}

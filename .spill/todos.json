@@ -1,0 +1,260 @@
+{
+  "S-1": {
+    "at": "2026-12-14T20:17:06.023Z",
+    "items": [
+      {
+        "text": "Write project.yml for XcodeGen (macOS 14, sandbox)",
+        "done": true
+      },
+      {
+        "text": "Write the entitlements file (user-selected read/write)",
+        "done": true
+      },
+      {
+        "text": "Write Info.plist settings (name, no main storyboard)",
+        "done": true
+      },
+      {
+        "text": "Write main.swift starting NSApplication",
+        "done": true
+      },
+      {
+        "text": "Write AppDelegate: launch shows the open panel",
+        "done": true
+      },
+      {
+        "text": "Open panel: folders only, one selection",
+        "done": true
+      },
+      {
+        "text": "Cancel at launch with no folder open quits",
+        "done": true
+      },
+      {
+        "text": "Choosing a folder opens the sorting window",
+        "done": true
+      },
+      {
+        "text": "Placeholder sorting view until S-2 is built",
+        "done": true
+      },
+      {
+        "text": "Build the main menu: app menu (About, Hide, Quit)",
+        "done": true
+      },
+      {
+        "text": "File menu: Open Folder... Cmd O",
+        "done": true
+      },
+      {
+        "text": "File menu: Close Window Cmd W",
+        "done": true
+      },
+      {
+        "text": "Edit and Window menus (standard)",
+        "done": true
+      },
+      {
+        "text": "Open Folder replaces the current folder",
+        "done": true
+      },
+      {
+        "text": "Generate the Xcode project",
+        "done": true
+      },
+      {
+        "text": "First build",
+        "done": true
+      },
+      {
+        "text": "Fix build errors",
+        "done": true
+      },
+      {
+        "text": "Add a build-and-run script",
+        "done": true
+      },
+      {
+        "text": "Check: launch shows only the open panel",
+        "done": true
+      },
+      {
+        "text": "Check: picking a folder opens the window",
+        "done": true
+      },
+      {
+        "text": "Check: Cmd O shows the panel again",
+        "done": true
+      },
+      {
+        "text": "Check: cancel at launch quits",
+        "done": true
+      },
+      {
+        "text": "Check: sandbox entitlements in the signed app",
+        "done": true
+      },
+      {
+        "text": "Record files and checks",
+        "done": true
+      }
+    ],
+    "quiet": true
+  },
+  "S-3": {
+    "at": "2026-12-14T20:20:13.721Z",
+    "items": [
+      {
+        "text": "Read S-3 and its decisions",
+        "done": true
+      },
+      {
+        "text": "Write PreviewView wrapping QLPreviewView",
+        "done": true
+      },
+      {
+        "text": "Turn off autoplay for video and audio",
+        "done": true
+      },
+      {
+        "text": "Reuse one QLPreviewView so swaps do not flash",
+        "done": true
+      },
+      {
+        "text": "Folder view: large Finder icon and name",
+        "done": true
+      },
+      {
+        "text": "Route folders to the folder view",
+        "done": true
+      },
+      {
+        "text": "Fill the space and resize with the window",
+        "done": true
+      },
+      {
+        "text": "Show the first item in the placeholder window for testing",
+        "done": true
+      },
+      {
+        "text": "Add the Quartz framework",
+        "done": true
+      },
+      {
+        "text": "Build",
+        "done": true
+      },
+      {
+        "text": "Fix build errors",
+        "done": true
+      },
+      {
+        "text": "Make test files: image, PDF, txt, mov, unknown, folder",
+        "done": true
+      },
+      {
+        "text": "Check: image",
+        "done": true
+      },
+      {
+        "text": "Check: PDF",
+        "done": true
+      },
+      {
+        "text": "Check: txt",
+        "done": true
+      },
+      {
+        "text": "Check: mov (no autoplay)",
+        "done": true
+      },
+      {
+        "text": "Check: unknown file shows an icon",
+        "done": true
+      },
+      {
+        "text": "Check: folder shows its icon and name",
+        "done": true
+      },
+      {
+        "text": "Check: resize",
+        "done": true
+      },
+      {
+        "text": "Record files and checks",
+        "done": true
+      }
+    ],
+    "quiet": true
+  },
+  "S-2": {
+    "at": "2026-12-14T21:17:32.519Z",
+    "items": [
+      {
+        "text": "Read S-2 v3 and D-9",
+        "done": true
+      },
+      {
+        "text": "History store: one line per folder in Application Support",
+        "done": true
+      },
+      {
+        "text": "Save the last decided item after each choice",
+        "done": true
+      },
+      {
+        "text": "Undo moves the line back",
+        "done": true
+      },
+      {
+        "text": "Resume after the last decided name on open",
+        "done": true
+      },
+      {
+        "text": "Done state reads Nothing new since last time",
+        "done": true
+      },
+      {
+        "text": "File > Start Over (Shift Cmd R)",
+        "done": true
+      },
+      {
+        "text": "Start Over clears the line and goes to the first item",
+        "done": true
+      },
+      {
+        "text": "Build",
+        "done": true
+      },
+      {
+        "text": "Fix build errors",
+        "done": true
+      },
+      {
+        "text": "Check: keep 2 of 5, reopen, 3rd item shows",
+        "done": true
+      },
+      {
+        "text": "Check: history.txt has one line per folder",
+        "done": true
+      },
+      {
+        "text": "Check: undo moves the line back",
+        "done": true
+      },
+      {
+        "text": "Check: Start Over shows the 1st item",
+        "done": true
+      },
+      {
+        "text": "Check: nothing new reads Nothing new since last time",
+        "done": true
+      },
+      {
+        "text": "Record files and checks",
+        "done": true
+      }
+    ],
+    "quiet": true
+  }
+}

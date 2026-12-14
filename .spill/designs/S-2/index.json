@@ -1,0 +1,50 @@
+{
+  "next": 194,
+  "artboards": [
+    {
+      "id": "ab-62",
+      "title": "Sorting window, dark",
+      "variant": "",
+      "width": "880px",
+      "height": "700px",
+      "created": "2026-12-14T20:17:44.624Z",
+      "status": "waiting"
+    },
+    {
+      "id": "ab-92",
+      "title": "Delete animation, mid-flight",
+      "variant": "",
+      "width": "880px",
+      "height": "700px",
+      "created": "2026-12-14T20:17:45.522Z",
+      "status": "waiting"
+    },
+    {
+      "id": "ab-120",
+      "title": "Done state",
+      "variant": "",
+      "width": "880px",
+      "height": "700px",
+      "created": "2026-12-14T20:17:46.332Z",
+      "status": "waiting"
+    },
+    {
+      "id": "ab-131",
+      "title": "Sorting window, light",
+      "variant": "",
+      "width": "880px",
+      "height": "700px",
+      "created": "2026-12-14T20:17:47.152Z",
+      "status": "waiting"
+    },
+    {
+      "id": "ab-161",
+      "title": "Open button on the preview",
+      "variant": "",
+      "width": "880px",
+      "height": "700px",
+      "created": "2026-12-14T21:03:29.789Z",
+      "status": "waiting"
+    }
+  ]
+}

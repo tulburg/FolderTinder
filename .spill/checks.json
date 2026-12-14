@@ -1,0 +1,90 @@
+{
+  "S-1": {
+    "at": "2026-12-14T20:17:06.023Z",
+    "running": false,
+    "results": [
+      {
+        "name": "Launching shows only the open panel, no window",
+        "pass": true,
+        "detail": "The app's only window at launch is the Open panel"
+      },
+      {
+        "name": "Picking a folder opens the sorting window on that folder",
+        "pass": true,
+        "detail": "Opened through the debug-only -FTOpenFolder hook (the system panel can't be clicked in the background); the window titled testfolder appeared"
+      },
+      {
+        "name": "Cancel at launch quits",
+        "pass": true,
+        "detail": "Cancel with no folder open: the process exited"
+      },
+      {
+        "name": "Cmd O opens the panel again",
+        "pass": true,
+        "detail": "File > Open Folder showed the panel; Cancel kept the open folder's window"
+      },
+      {
+        "name": "Sandboxed with user-selected read/write only",
+        "pass": true,
+        "detail": "codesign shows app-sandbox and files.user-selected.read-write, nothing else"
+      }
+    ]
+  },
+  "S-3": {
+    "at": "2026-12-14T20:20:13.721Z",
+    "running": false,
+    "results": [
+      {
+        "name": "An image shows",
+        "pass": true,
+        "detail": "a_image.jpg rendered by Quick Look, filling the window"
+      },
+      {
+        "name": "A PDF shows",
+        "pass": true,
+        "detail": "b_doc.pdf rendered as a scrollable PDF"
+      },
+      {
+        "name": "A .txt shows",
+        "pass": true,
+        "detail": "c_notes.txt rendered as text"
+      },
+      {
+        "name": "A .mov shows, without autoplay",
+        "pass": true,
+        "detail": "d_clip.mov showed its first frame; two screenshots seconds apart were identical"
+      },
+      {
+        "name": "An unknown file shows as an icon",
+        "pass": true,
+        "detail": "e_data.xyz shows its large icon and its name"
+      },
+      {
+        "name": "A folder shows its large folder icon and name",
+        "pass": true,
+        "detail": "Photos shows the Finder folder icon and its name"
+      }
+    ]
+  },
+  "S-2": {
+    "at": "2026-12-14T21:17:32.519Z",
+    "running": false,
+    "results": [
+      {
+        "name": "Keep 2 of 5, close, open again: the 3rd item shows; Start Over shows the 1st",
+        "pass": true,
+        "detail": "Kept a and b, quit, reopened: it resumed on c.txt (keeping it wrote c.txt). File > Start Over went back to a.txt"
+      },
+      {
+        "name": "One line per folder in history.txt, updated as you go; undo moves it back",
+        "pass": true,
+        "detail": "Line read \"<folder>\\tb.txt\" after two Keeps and a.txt after Undo; Start Over removed it; one line for the folder throughout"
+      },
+      {
+        "name": "Opening a fully sorted folder reads Nothing new since last time",
+        "pass": true,
+        "detail": "After keeping all 5 and reopening: All sorted, Nothing new since last time"
+      }
+    ]
+  }
+}
